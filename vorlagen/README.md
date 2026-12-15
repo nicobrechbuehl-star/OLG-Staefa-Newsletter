@@ -1,6 +1,6 @@
 # OLG Stäfa – Newsletter-Mastervorlage
 
-Version 1.0 · Layoutgrundlage: versandte Dezember-Ausgabe 2026. Diese Ausgabe bleibt unverändert.
+Version 1.1 · Layoutgrundlage: versandte Dezember-Ausgabe 2026. Diese Ausgabe bleibt unverändert. Die Zentrierung von Header und Footer wurde am 15.12.2026 anhand der Sonderausgabe durch den Nutzer im ClubDesk-Editor bestätigt.
 
 ## Neue Monatsausgabe erstellen
 1. `Newsletter_Vorlage.html` kopieren, beispielsweise nach `2027/01/Newsletter_Januar_2027.html`. Die Masterdatei nie mit Monatsinhalten überschreiben.
@@ -10,6 +10,12 @@ Version 1.0 · Layoutgrundlage: versandte Dezember-Ausgabe 2026. Diese Ausgabe b
 5. Monatsbilder und Dokumente öffentlich per HTTPS verlinken, im jeweiligen Monatsordner ablegen. Das Original-Vereinslogo ist über eine festgeschriebene GitHub-Revision eingebunden und bleibt dadurch unabhängig von späteren Änderungen am Dezember-Ordner.
 6. Buttons tabellenbasiert gestalten. Termine und Meldeschlüsse untereinander. Links, Daten, Bildbeschreibungen und alle Platzhalter prüfen.
 7. Vor dem Versand Testmail aus dem tatsächlichen Versandprogramm an Handy, neues Outlook und klassisches Outlook senden.
+
+## ClubDesk-kompatible Zentrierung
+- Header: Untertitel und Haupttitel jeweils in separaten, zentriert positionierten HTML-Tabellen (`align="center"`, `width:auto`, `margin:0 auto`). Text in `span`-Elementen statt `h1` oder `p`.
+- Footer: Datumszeile und Linkzeile ebenfalls jeweils in einer eigenen zentrierten Tabelle. Beide Zeilen bleiben als Text bzw. klickbare Links erhalten.
+- Diese Tabellenstruktur nicht durch gewöhnliche Absätze oder Überschriften ersetzen. Die alleinige Textausrichtung wurde beim Einfügen in ClubDesk nicht zuverlässig übernommen.
+- Fliesstext und Beitragstitel bleiben linksbündig; die bisherigen Seitenränder bleiben unverändert.
 
 ## Responsive Layout
 - Desktop: 680 px maximale Newsletterbreite, 580 px maximale Inhaltsbreite, ergibt bei voller Breite 50 px Innenabstand pro Seite.
