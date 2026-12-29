@@ -1,14 +1,14 @@
 # OLG Stäfa – Newsletter-Mastervorlage
 
-Version 1.2 · Layoutgrundlage: versandte Dezember-Ausgabe 2026. Diese Ausgabe bleibt unverändert. Die Zentrierung von Header und Footer wurde am 15.12.2026 anhand der Sonderausgabe durch den Nutzer im ClubDesk-Editor bestätigt.
+Version 1.3 · Layoutgrundlage: versandte Dezember-Ausgabe 2026. Diese Ausgabe bleibt unverändert. Die Zentrierung von Header und Footer wurde am 15.12.2026 anhand der Sonderausgabe durch den Nutzer im ClubDesk-Editor bestätigt.
 
 ## Neue Monatsausgabe erstellen
 1. `Newsletter_Vorlage.html` kopieren, beispielsweise nach `2027/01/Newsletter_Januar_2027.html`. Die Masterdatei nie mit Monatsinhalten überschreiben.
 2. Alle Platzhalter in doppelten geschweiften Klammern ersetzen, auch im HTML-Titel und Footer. Unbenutzte Beitragsblöcke und Rubriken vollständig löschen. Nummerierung bei Bedarf anpassen.
 3. Grusstext ohne Überschrift; optionales Gedicht zentriert, kursiv und mit getrennten Strophen. Danach der Kasten «Nicht verpassen» mit den nächsten zwei bis vier Fristen; ohne Fristen ganz entfernen. Meldeschlüsse in Beiträgen stehen im gelben Feld unter dem Datum; ohne Frist das Feld entfernen.
 4. Beiträge mit Bildern: Titel über volle Breite, Bild erst neben dem Fliesstext. Die Beispielillustration ist nur ein Layoutmuster und muss ersetzt oder entfernt werden. Bildabstand 12 px am Desktop, 10 px bei schmaleren Desktopfenstern, 8 px bei mobiler Stapelung. Automatische proportionale Anpassung an die Texthöhe bei unterstützten Clients. Für andere Clients feste Fallback-Bildbreite 110 px; bei kurzen Texten manuell reduzieren.
-5. Bilder und PDFs im öffentlichen Repository [OLG-Staefa-Newsletter_Dateien](https://github.com/nicobrechbuehl-star/OLG-Staefa-Newsletter_Dateien) unter `JJJJ/MM/` ablegen, nicht in diesem Repository. Die URL lautet immer `https://nicobrechbuehl-star.github.io/OLG-Staefa-Newsletter_Dateien/JJJJ/MM/dateiname`. Dateinamen klein schreiben, ohne Leerzeichen und Umlaute. Keine Dateien mit privaten Kontaktangaben ablegen. Nach dem Versand nichts verschieben, umbenennen oder löschen. Der Header mit dem Vereinslogo liegt dort unter `allgemein/`.
-6. Buttons tabellenbasiert gestalten. Termine und Meldeschlüsse untereinander. Links, Daten, Bildbeschreibungen und alle Platzhalter prüfen.
+5. Bilder und PDFs im öffentlichen Repository [OLG-Staefa-Newsletter_Dateien](https://github.com/nicobrechbuehl-star/OLG-Staefa-Newsletter_Dateien) unter `JJJJ/MM/` ablegen, nicht in diesem Repository. Die URL lautet immer `https://nicobrechbuehl-star.github.io/OLG-Staefa-Newsletter_Dateien/JJJJ/MM/dateiname`. Dateinamen klein schreiben, ohne Leerzeichen und Umlaute. Keine Dateien mit privaten Kontaktangaben ablegen. Nach dem Versand nichts verschieben, umbenennen oder löschen. Der Header mit dem Vereinslogo liegt dort unter `allgemein/` (`header-olg-staefa-flach.png`, ohne Schriftzug, weil «OLG Stäfa» direkt darunter steht).
+6. Vorschautext ganz oben ausfüllen: ein Satz mit höchstens etwa 80 Zeichen, der im Posteingang neben dem Betreff erscheint, zum Beispiel «Ski-Weekend: jetzt anmelden bis 12. Januar». Buttons tabellenbasiert gestalten. Höchstens ein gelber Button pro Ausgabe, für den wichtigsten Aufruf; alle anderen sind dunkelblau. Termine und Meldeschlüsse untereinander. Links, Daten, Bildbeschreibungen und alle Platzhalter prüfen.
 7. Vor dem Versand Testmail aus dem tatsächlichen Versandprogramm an Handy, neues Outlook und klassisches Outlook senden.
 
 ## ClubDesk-kompatible Zentrierung
