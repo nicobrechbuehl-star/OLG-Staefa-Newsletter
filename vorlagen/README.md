@@ -1,11 +1,11 @@
 # OLG Stäfa – Newsletter-Mastervorlage
 
-Version 1.1 · Layoutgrundlage: versandte Dezember-Ausgabe 2026. Diese Ausgabe bleibt unverändert. Die Zentrierung von Header und Footer wurde am 15.12.2026 anhand der Sonderausgabe durch den Nutzer im ClubDesk-Editor bestätigt.
+Version 1.2 · Layoutgrundlage: versandte Dezember-Ausgabe 2026. Diese Ausgabe bleibt unverändert. Die Zentrierung von Header und Footer wurde am 15.12.2026 anhand der Sonderausgabe durch den Nutzer im ClubDesk-Editor bestätigt.
 
 ## Neue Monatsausgabe erstellen
 1. `Newsletter_Vorlage.html` kopieren, beispielsweise nach `2027/01/Newsletter_Januar_2027.html`. Die Masterdatei nie mit Monatsinhalten überschreiben.
 2. Alle Platzhalter in doppelten geschweiften Klammern ersetzen, auch im HTML-Titel und Footer. Unbenutzte Beitragsblöcke und Rubriken vollständig löschen. Nummerierung bei Bedarf anpassen.
-3. Grusstext ohne Überschrift; optionales Gedicht zentriert, kursiv und mit getrennten Strophen.
+3. Grusstext ohne Überschrift; optionales Gedicht zentriert, kursiv und mit getrennten Strophen. Danach der Kasten «Nicht verpassen» mit den nächsten zwei bis vier Fristen; ohne Fristen ganz entfernen. Meldeschlüsse in Beiträgen stehen im gelben Feld unter dem Datum; ohne Frist das Feld entfernen.
 4. Beiträge mit Bildern: Titel über volle Breite, Bild erst neben dem Fliesstext. Die Beispielillustration ist nur ein Layoutmuster und muss ersetzt oder entfernt werden. Bildabstand 12 px am Desktop, 10 px bei schmaleren Desktopfenstern, 8 px bei mobiler Stapelung. Automatische proportionale Anpassung an die Texthöhe bei unterstützten Clients. Für andere Clients feste Fallback-Bildbreite 110 px; bei kurzen Texten manuell reduzieren.
 5. Bilder und PDFs im öffentlichen Repository [OLG-Staefa-Newsletter_Dateien](https://github.com/nicobrechbuehl-star/OLG-Staefa-Newsletter_Dateien) unter `JJJJ/MM/` ablegen, nicht in diesem Repository. Die URL lautet immer `https://nicobrechbuehl-star.github.io/OLG-Staefa-Newsletter_Dateien/JJJJ/MM/dateiname`. Dateinamen klein schreiben, ohne Leerzeichen und Umlaute. Keine Dateien mit privaten Kontaktangaben ablegen. Nach dem Versand nichts verschieben, umbenennen oder löschen. Der Header mit dem Vereinslogo liegt dort unter `allgemein/`.
 6. Buttons tabellenbasiert gestalten. Termine und Meldeschlüsse untereinander. Links, Daten, Bildbeschreibungen und alle Platzhalter prüfen.
@@ -15,17 +15,20 @@ Version 1.1 · Layoutgrundlage: versandte Dezember-Ausgabe 2026. Diese Ausgabe b
 - Header: Untertitel und Haupttitel jeweils in separaten, zentriert positionierten HTML-Tabellen (`align="center"`, `width:auto`, `margin:0 auto`). Text in `span`-Elementen statt `h1` oder `p`.
 - Footer: Datumszeile und Linkzeile ebenfalls jeweils in einer eigenen zentrierten Tabelle. Beide Zeilen bleiben als Text bzw. klickbare Links erhalten.
 - Diese Tabellenstruktur nicht durch gewöhnliche Absätze oder Überschriften ersetzen. Die alleinige Textausrichtung wurde beim Einfügen in ClubDesk nicht zuverlässig übernommen.
-- Fliesstext und Beitragstitel bleiben linksbündig; die bisherigen Seitenränder bleiben unverändert.
+- Fliesstext und Beitragstitel bleiben linksbündig; die Seitenränder stehen unter «Responsive Layout».
 
 ## Responsive Layout
 - Desktop: 680 px maximale Newsletterbreite, 580 px maximale Inhaltsbreite, ergibt bei voller Breite 50 px Innenabstand pro Seite.
-- Handy: 100 % verfügbare Breite, 0 px horizontaler Aussenrand, lediglich 5 px Sicherheitsabstand pro Textseite. Die Breiten werden direkt über fluide HTML-Tabellen und Inline-max-width geregelt. Keine festen 50-px-Paddings in Beitragszeilen.
+- Handy: 100 % verfügbare Breite, 0 px horizontaler Aussenrand, 12 px Sicherheitsabstand pro Textseite. Bewusst nicht mehr: Outlook und womöglich andere Mailprogramme fügen am Handy einen eigenen Rand hinzu, der sich dazuaddiert und den Text sonst in die Mitte quetscht. Die Breiten werden direkt über fluide HTML-Tabellen und Inline-max-width geregelt. Keine festen 50-px-Paddings in Beitragszeilen.
 - Klassisches Outlook: bedingte MSO-Tabellen mit 680 bzw. 580 px Desktopbreite. Rechteckige Ecken sind dort eine bewusst akzeptierte Rückfalllösung; keine grossen VML-Textboxen mit fixen Höhen.
 - Wenn ein Mailprogramm Inline-CSS oder bedingte Kommentare entfernt, kann die Darstellung abweichen. CSS-Regeln für Bildskalierung, mobile Stapelung und Typografie sind Verbesserungen, keine Voraussetzung für die grundlegende Breitenlogik in Clients mit Inline-max-width-Unterstützung.
 
 ## Gestaltungsregeln
 - Clubfarben Dunkelblau #142e4c und Gelb #f7c948.
-- Barlow Condensed, Aptos Narrow, Arial Narrow, Segoe UI, Helvetica Neue, Helvetica, sans-serif. Gedicht Georgia.
+- Schriftreihenfolge: Barlow Condensed (Webschrift), dann schmale Systemschriften: Bahnschrift Condensed (Windows), Avenir Next Condensed (iPhone, Mac), Roboto Condensed und sans-serif-condensed (Android), Aptos Narrow, Arial Narrow. Zuletzt Segoe UI, Helvetica Neue, Helvetica, sans-serif. Gedicht Georgia.
+- Klassisches Outlook erhält die schmale Windows-Schrift über einen eigenen `[if mso]`-Stilblock im Kopf. Diesen Block beim Kopieren nicht entfernen.
+- Schriftgrössen: Fliesstext und Terminlisten 15 px, Datumszeilen und Meldeschluss-Feld 14 px, Rubrik-Übertitel 12 px, Gedicht 15 px.
+- Meldeschlüsse: gelbes Feld #f7c948 mit dunkelblauer, fetter Schrift, als Tabellenzelle aufgebaut.
 - Nummerierte Hauptrubriken mit identischer oberer und unterer Linie und gelbem Akzent.
 - Beiträge ohne graue Rahmen, dunkelblauer linker Titelakzent, keine kleinen Übertitel.
 - Linksbündiger Fliesstext, gerundeter Header und Gedichtrahmen in unterstützten Clients.
