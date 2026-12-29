@@ -25,7 +25,8 @@ Version 1.2 · Layoutgrundlage: versandte Dezember-Ausgabe 2026. Diese Ausgabe b
 
 ## Gestaltungsregeln
 - Clubfarben Dunkelblau #142e4c und Gelb #f7c948.
-- Barlow Condensed, Aptos Narrow, Arial Narrow, Segoe UI, Helvetica Neue, Helvetica, sans-serif. Gedicht Georgia.
+- Schriftreihenfolge: Barlow Condensed (Webschrift), dann schmale Systemschriften: Bahnschrift Condensed (Windows), Avenir Next Condensed (iPhone, Mac), Roboto Condensed und sans-serif-condensed (Android), Aptos Narrow, Arial Narrow. Zuletzt Segoe UI, Helvetica Neue, Helvetica, sans-serif. Gedicht Georgia.
+- Klassisches Outlook erhält die schmale Windows-Schrift über einen eigenen `[if mso]`-Stilblock im Kopf. Diesen Block beim Kopieren nicht entfernen.
 - Schriftgrössen: Fliesstext und Terminlisten 15 px, Datumszeilen und Meldeschluss-Feld 14 px, Rubrik-Übertitel 12 px, Gedicht 15 px.
 - Meldeschlüsse: gelbes Feld #f7c948 mit dunkelblauer, fetter Schrift, als Tabellenzelle aufgebaut.
 - Nummerierte Hauptrubriken mit identischer oberer und unterer Linie und gelbem Akzent.
