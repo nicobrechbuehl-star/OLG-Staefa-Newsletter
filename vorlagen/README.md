@@ -27,9 +27,9 @@ Version 1.3 · Layoutgrundlage: versandte Dezember-Ausgabe 2026. Diese Ausgabe b
 - Clubfarben Dunkelblau #142e4c und Gelb #f7c948.
 - Schriftreihenfolge: Barlow Condensed (Webschrift), dann schmale Systemschriften: Bahnschrift Condensed (Windows), Avenir Next Condensed (iPhone, Mac), Roboto Condensed und sans-serif-condensed (Android), Aptos Narrow, Arial Narrow. Zuletzt Segoe UI, Helvetica Neue, Helvetica, sans-serif. Gedicht Georgia.
 - Klassisches Outlook erhält die schmale Windows-Schrift über einen eigenen `[if mso]`-Stilblock im Kopf. Diesen Block beim Kopieren nicht entfernen.
-- Schriftgrössen: Fliesstext und Terminlisten 15 px, Datumszeilen und Meldeschluss-Feld 14 px, Rubrik-Übertitel 13 px, Gedicht 15 px.
+- Schriftgrössen: Fliesstext und Terminlisten 15 px, Datumszeilen und Meldeschluss-Feld 14 px, Rubrik-Übertitel 12 px, Gedicht 15 px.
 - Meldeschlüsse: gelbes Feld #f7c948 mit dunkelblauer, fetter Schrift, als Tabellenzelle aufgebaut.
-- Hauptrubriken: Nummer (ohne führende Null) in Gelb #f7c948 auf dunkelblauem Feld #142e4c, daneben heller Balken #eef3f8 mit dezentem Übertitel und Rubriktitel 27 px (Handy 23 px). Aussenecken 12 px gerundet, im klassischen Outlook eckig. Beitragstitel 21 px. Der Kasten «Nicht verpassen» bleibt heller und hat links nur einen gelben Strich.
+- Nummerierte Hauptrubriken (01 bis 07) auf hellem Balken #e9eff5 mit gelbem Strich #f7c948 zwischen Nummer und Titel. Die Nummer steht zentriert in einem 62 px breiten Feld. Rubriktitel 25 px (Handy 23 px), Beitragstitel 21 px. Der Kasten «Nicht verpassen» bleibt heller und hat den gelben Strich ganz links, damit er sich unterscheidet.
 - Beiträge ohne graue Rahmen, dunkelblauer linker Titelakzent, keine kleinen Übertitel.
 - Linksbündiger Fliesstext, gerundeter Header und Gedichtrahmen in unterstützten Clients.
 - Keine Änderungen an bereits versandten Ausgaben.
