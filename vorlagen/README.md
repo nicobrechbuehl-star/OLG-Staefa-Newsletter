@@ -19,14 +19,14 @@ Version 1.2 · Layoutgrundlage: versandte Dezember-Ausgabe 2026. Diese Ausgabe b
 
 ## Responsive Layout
 - Desktop: 680 px maximale Newsletterbreite, 580 px maximale Inhaltsbreite, ergibt bei voller Breite 50 px Innenabstand pro Seite.
-- Handy: 100 % verfügbare Breite, 0 px horizontaler Aussenrand, 10 px Sicherheitsabstand pro Textseite. Bewusst nicht mehr: Outlook und womöglich andere Mailprogramme fügen am Handy einen eigenen Rand hinzu, der sich dazuaddiert und den Text sonst in die Mitte quetscht. Die Breiten werden direkt über fluide HTML-Tabellen und Inline-max-width geregelt. Keine festen 50-px-Paddings in Beitragszeilen.
+- Handy: 100 % verfügbare Breite, 0 px horizontaler Aussenrand, 12 px Sicherheitsabstand pro Textseite. Bewusst nicht mehr: Outlook und womöglich andere Mailprogramme fügen am Handy einen eigenen Rand hinzu, der sich dazuaddiert und den Text sonst in die Mitte quetscht. Die Breiten werden direkt über fluide HTML-Tabellen und Inline-max-width geregelt. Keine festen 50-px-Paddings in Beitragszeilen.
 - Klassisches Outlook: bedingte MSO-Tabellen mit 680 bzw. 580 px Desktopbreite. Rechteckige Ecken sind dort eine bewusst akzeptierte Rückfalllösung; keine grossen VML-Textboxen mit fixen Höhen.
 - Wenn ein Mailprogramm Inline-CSS oder bedingte Kommentare entfernt, kann die Darstellung abweichen. CSS-Regeln für Bildskalierung, mobile Stapelung und Typografie sind Verbesserungen, keine Voraussetzung für die grundlegende Breitenlogik in Clients mit Inline-max-width-Unterstützung.
 
 ## Gestaltungsregeln
 - Clubfarben Dunkelblau #142e4c und Gelb #f7c948.
 - Barlow Condensed, Aptos Narrow, Arial Narrow, Segoe UI, Helvetica Neue, Helvetica, sans-serif. Gedicht Georgia.
-- Schriftgrössen: Fliesstext und Terminlisten 17 px, Datumszeilen und Meldeschluss-Feld 15 px, Rubrik-Übertitel 12 px, Gedicht 15 px.
+- Schriftgrössen: Fliesstext und Terminlisten 15 px, Datumszeilen und Meldeschluss-Feld 14 px, Rubrik-Übertitel 12 px, Gedicht 15 px.
 - Meldeschlüsse: gelbes Feld #f7c948 mit dunkelblauer, fetter Schrift, als Tabellenzelle aufgebaut.
 - Nummerierte Hauptrubriken mit identischer oberer und unterer Linie und gelbem Akzent.
 - Beiträge ohne graue Rahmen, dunkelblauer linker Titelakzent, keine kleinen Übertitel.
